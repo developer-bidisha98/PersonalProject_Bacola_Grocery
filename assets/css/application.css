@@ -1,0 +1,129 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    color: black;
+    font-family:  "Google Sans", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 30px;
+    overflow-x: hidden;
+    margin: auto;
+    width: 100%;
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-family: "Dosis", sans-serif;
+    color: rgb(27, 26, 26);
+    margin: 0;
+    padding: 0;
+}
+
+a{
+    text-decoration: none;
+    transition: all 0.3s ease-in-out;
+}
+a:hover{
+    text-decoration: none;
+}
+a:focus{
+    outline: none;
+}
+ul{
+    margin: 0;
+    padding: 0;
+}
+ul li{
+    list-style: none;
+}
+
+.ul_nav{
+    font-size: 13px;
+}
+.btn_nav{
+    border-radius: 20px;
+    padding: 0 18px;
+    font-size: 13px;
+    
+}
+.headtext{
+    padding-top: 130px;
+}
+.subtext{
+    font-weight: 300;
+    color: rgb(114, 110, 110);
+}
+.btn_content{
+    background-color: #82B440;
+    border-radius: 4px ;
+    font-weight: 500;
+    font-size: 14px;
+    
+}
+.top_sec{
+    background-color: #F9F3F2;
+}
+.startcontent{
+    padding-bottom: 150px;
+}
+.contenttext{
+    padding-top: 130px;
+}
+.sec_b{
+    background-color: #121B1F;
+    padding-bottom: 150px;
+}
+.card{
+    border: 1px solid #f2f2f2;
+    background-color: transparent;
+    cursor: pointer;
+}
+.card:hover{
+    opacity: 0.8;
+}
+
+.sec_c, .sec_d, .sec_e, .sec_f, .sec_g, .sec_h, .sec_i, .sec_j, .sec_k, .sec_l, .sec_m{
+    padding-top: 130px;
+    padding-bottom: 130px;
+}
+.sec_d, .sec_f, .sec_h, .sec_j, .sec_l{
+    background-color: #121B1F;
+   
+}
+.Docsupport{
+    background-color: #121B1F;
+    padding-top: 120px;
+    padding-bottom: 120px;
+}
+a{
+    color: #e8e3e3;
+}
+a:hover{
+    text-decoration: underline;
+}
+.icon{
+    font-size: 50px;
+    color: white;
+ 
+}
+.icontext{
+    font-size: 13px;
+}
+.theme{
+   padding:120px 0 ;
+}
+.lastcard{
+    border: 2px solid #f1e7e7;
+}
+.endcard{ 
+    height: 193px;
+}
+.footer{
+    padding-top: 130px;
+    padding-bottom: 130px;
+    background-color: #191919;
+}
+.footer_btn{
+    background-color: #82B440; 
+    border-radius: 4px;
+}
